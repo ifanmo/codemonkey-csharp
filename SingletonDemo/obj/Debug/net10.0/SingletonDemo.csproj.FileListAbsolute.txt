@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/SingletonDemo/bin/Debug/net10.0/SingletonDemo
+/Users/ifanmorgan/Desktop/SingletonDemo/bin/Debug/net10.0/SingletonDemo.deps.json
+/Users/ifanmorgan/Desktop/SingletonDemo/bin/Debug/net10.0/SingletonDemo.runtimeconfig.json
+/Users/ifanmorgan/Desktop/SingletonDemo/bin/Debug/net10.0/SingletonDemo.dll
+/Users/ifanmorgan/Desktop/SingletonDemo/bin/Debug/net10.0/SingletonDemo.pdb
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/SingletonDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/SingletonDemo.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/SingletonDemo.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/SingletonDemo.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/SingletonDemo.dll
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/refint/SingletonDemo.dll
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/SingletonDemo.pdb
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/SingletonDemo.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/SingletonDemo/obj/Debug/net10.0/ref/SingletonDemo.dll

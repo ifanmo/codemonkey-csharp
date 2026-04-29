@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Functions/bin/Debug/net10.0/Functions
+/Users/ifanmorgan/Desktop/Functions/bin/Debug/net10.0/Functions.deps.json
+/Users/ifanmorgan/Desktop/Functions/bin/Debug/net10.0/Functions.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Functions/bin/Debug/net10.0/Functions.dll
+/Users/ifanmorgan/Desktop/Functions/bin/Debug/net10.0/Functions.pdb
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/Functions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/Functions.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/Functions.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/Functions.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/Functions.dll
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/refint/Functions.dll
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/Functions.pdb
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/Functions.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Functions/obj/Debug/net10.0/ref/Functions.dll

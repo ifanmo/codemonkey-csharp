@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arrays", "Arrays.csproj", "{34C61E07-33DC-4463-B63F-64900CB9F263}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34C61E07-33DC-4463-B63F-64900CB9F263}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34C61E07-33DC-4463-B63F-64900CB9F263}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34C61E07-33DC-4463-B63F-64900CB9F263}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34C61E07-33DC-4463-B63F-64900CB9F263}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

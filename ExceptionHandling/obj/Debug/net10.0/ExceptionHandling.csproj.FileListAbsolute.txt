@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ExceptionHandling.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ExceptionHandling.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ExceptionHandling.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ExceptionHandling.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/ExceptionHandling/bin/Debug/net10.0/ExceptionHandling
+/Users/ifanmorgan/Desktop/ExceptionHandling/bin/Debug/net10.0/ExceptionHandling.deps.json
+/Users/ifanmorgan/Desktop/ExceptionHandling/bin/Debug/net10.0/ExceptionHandling.runtimeconfig.json
+/Users/ifanmorgan/Desktop/ExceptionHandling/bin/Debug/net10.0/ExceptionHandling.dll
+/Users/ifanmorgan/Desktop/ExceptionHandling/bin/Debug/net10.0/ExceptionHandling.pdb
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ExceptionHandling.dll
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/refint/ExceptionHandling.dll
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ExceptionHandling.pdb
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ExceptionHandling.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/ExceptionHandling/obj/Debug/net10.0/ref/ExceptionHandling.dll

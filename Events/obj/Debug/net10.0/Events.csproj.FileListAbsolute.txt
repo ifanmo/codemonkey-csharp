@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Events/bin/Debug/net10.0/Events
+/Users/ifanmorgan/Desktop/Events/bin/Debug/net10.0/Events.deps.json
+/Users/ifanmorgan/Desktop/Events/bin/Debug/net10.0/Events.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Events/bin/Debug/net10.0/Events.dll
+/Users/ifanmorgan/Desktop/Events/bin/Debug/net10.0/Events.pdb
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/Events.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/Events.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/Events.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/Events.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/Events.dll
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/refint/Events.dll
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/Events.pdb
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/Events.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Events/obj/Debug/net10.0/ref/Events.dll

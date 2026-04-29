@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/DataBoxing/bin/Debug/net10.0/DataBoxing
+/Users/ifanmorgan/Desktop/DataBoxing/bin/Debug/net10.0/DataBoxing.deps.json
+/Users/ifanmorgan/Desktop/DataBoxing/bin/Debug/net10.0/DataBoxing.runtimeconfig.json
+/Users/ifanmorgan/Desktop/DataBoxing/bin/Debug/net10.0/DataBoxing.dll
+/Users/ifanmorgan/Desktop/DataBoxing/bin/Debug/net10.0/DataBoxing.pdb
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/DataBoxing.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/DataBoxing.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/DataBoxing.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/DataBoxing.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/DataBoxing.dll
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/refint/DataBoxing.dll
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/DataBoxing.pdb
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/DataBoxing.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/DataBoxing/obj/Debug/net10.0/ref/DataBoxing.dll

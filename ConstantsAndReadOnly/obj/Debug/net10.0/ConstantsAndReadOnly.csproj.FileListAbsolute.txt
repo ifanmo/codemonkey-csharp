@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/bin/Debug/net10.0/ConstantsAndReadOnly
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/bin/Debug/net10.0/ConstantsAndReadOnly.deps.json
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/bin/Debug/net10.0/ConstantsAndReadOnly.runtimeconfig.json
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/bin/Debug/net10.0/ConstantsAndReadOnly.dll
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/bin/Debug/net10.0/ConstantsAndReadOnly.pdb
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ConstantsAndReadOnly.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ConstantsAndReadOnly.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ConstantsAndReadOnly.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ConstantsAndReadOnly.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ConstantsAndReadOnly.dll
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/refint/ConstantsAndReadOnly.dll
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ConstantsAndReadOnly.pdb
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ConstantsAndReadOnly.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/ConstantsAndReadOnly/obj/Debug/net10.0/ref/ConstantsAndReadOnly.dll

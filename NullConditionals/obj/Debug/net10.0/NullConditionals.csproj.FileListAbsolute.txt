@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/NullConditionals/bin/Debug/net10.0/NullConditionals
+/Users/ifanmorgan/Desktop/NullConditionals/bin/Debug/net10.0/NullConditionals.deps.json
+/Users/ifanmorgan/Desktop/NullConditionals/bin/Debug/net10.0/NullConditionals.runtimeconfig.json
+/Users/ifanmorgan/Desktop/NullConditionals/bin/Debug/net10.0/NullConditionals.dll
+/Users/ifanmorgan/Desktop/NullConditionals/bin/Debug/net10.0/NullConditionals.pdb
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/NullConditionals.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/NullConditionals.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/NullConditionals.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/NullConditionals.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/NullConditionals.dll
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/refint/NullConditionals.dll
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/NullConditionals.pdb
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/NullConditionals.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/NullConditionals/obj/Debug/net10.0/ref/NullConditionals.dll

@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/ControlFlow/bin/Debug/net10.0/ControlFlow
+/Users/ifanmorgan/Desktop/ControlFlow/bin/Debug/net10.0/ControlFlow.deps.json
+/Users/ifanmorgan/Desktop/ControlFlow/bin/Debug/net10.0/ControlFlow.runtimeconfig.json
+/Users/ifanmorgan/Desktop/ControlFlow/bin/Debug/net10.0/ControlFlow.dll
+/Users/ifanmorgan/Desktop/ControlFlow/bin/Debug/net10.0/ControlFlow.pdb
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ControlFlow.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ControlFlow.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ControlFlow.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ControlFlow.dll
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/refint/ControlFlow.dll
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ControlFlow.pdb
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ControlFlow.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/ControlFlow/obj/Debug/net10.0/ref/ControlFlow.dll

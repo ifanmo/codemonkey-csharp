@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interfaces", "Interfaces.csproj", "{EFD2F4FD-5392-4838-AC75-377E071B840A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFD2F4FD-5392-4838-AC75-377E071B840A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFD2F4FD-5392-4838-AC75-377E071B840A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFD2F4FD-5392-4838-AC75-377E071B840A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFD2F4FD-5392-4838-AC75-377E071B840A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

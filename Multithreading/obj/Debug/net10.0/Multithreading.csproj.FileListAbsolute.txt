@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Multithreading/bin/Debug/net10.0/Multithreading
+/Users/ifanmorgan/Desktop/Multithreading/bin/Debug/net10.0/Multithreading.deps.json
+/Users/ifanmorgan/Desktop/Multithreading/bin/Debug/net10.0/Multithreading.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Multithreading/bin/Debug/net10.0/Multithreading.dll
+/Users/ifanmorgan/Desktop/Multithreading/bin/Debug/net10.0/Multithreading.pdb
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/Multithreading.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/Multithreading.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/Multithreading.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/Multithreading.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/Multithreading.dll
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/refint/Multithreading.dll
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/Multithreading.pdb
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/Multithreading.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Multithreading/obj/Debug/net10.0/ref/Multithreading.dll

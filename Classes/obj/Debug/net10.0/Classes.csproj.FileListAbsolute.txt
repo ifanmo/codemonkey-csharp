@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Classes/bin/Debug/net10.0/Classes
+/Users/ifanmorgan/Desktop/Classes/bin/Debug/net10.0/Classes.deps.json
+/Users/ifanmorgan/Desktop/Classes/bin/Debug/net10.0/Classes.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Classes/bin/Debug/net10.0/Classes.dll
+/Users/ifanmorgan/Desktop/Classes/bin/Debug/net10.0/Classes.pdb
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/Classes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/Classes.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/Classes.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/Classes.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/Classes.dll
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/refint/Classes.dll
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/Classes.pdb
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/Classes.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Classes/obj/Debug/net10.0/ref/Classes.dll

@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/NullOperator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/NullOperator.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/NullOperator.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/NullOperator.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/NullOperator/bin/Debug/net10.0/NullOperator
+/Users/ifanmorgan/Desktop/NullOperator/bin/Debug/net10.0/NullOperator.deps.json
+/Users/ifanmorgan/Desktop/NullOperator/bin/Debug/net10.0/NullOperator.runtimeconfig.json
+/Users/ifanmorgan/Desktop/NullOperator/bin/Debug/net10.0/NullOperator.dll
+/Users/ifanmorgan/Desktop/NullOperator/bin/Debug/net10.0/NullOperator.pdb
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/NullOperator.dll
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/refint/NullOperator.dll
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/NullOperator.pdb
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/NullOperator.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/NullOperator/obj/Debug/net10.0/ref/NullOperator.dll

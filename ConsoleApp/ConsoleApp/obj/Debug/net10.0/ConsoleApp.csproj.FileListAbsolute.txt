@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.deps.json
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.runtimeconfig.json
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.dll
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.pdb
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.dll
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/refint/ConsoleApp.dll
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.pdb
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ref/ConsoleApp.dll

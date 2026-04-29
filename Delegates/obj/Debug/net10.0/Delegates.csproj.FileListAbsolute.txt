@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Delegates/bin/Debug/net10.0/Delegates
+/Users/ifanmorgan/Desktop/Delegates/bin/Debug/net10.0/Delegates.deps.json
+/Users/ifanmorgan/Desktop/Delegates/bin/Debug/net10.0/Delegates.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Delegates/bin/Debug/net10.0/Delegates.dll
+/Users/ifanmorgan/Desktop/Delegates/bin/Debug/net10.0/Delegates.pdb
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/Delegates.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/Delegates.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/Delegates.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/Delegates.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/Delegates.dll
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/refint/Delegates.dll
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/Delegates.pdb
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/Delegates.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Delegates/obj/Debug/net10.0/ref/Delegates.dll

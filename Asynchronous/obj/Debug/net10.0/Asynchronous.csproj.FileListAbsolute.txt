@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Asynchronous/bin/Debug/net10.0/Asynchronous
+/Users/ifanmorgan/Desktop/Asynchronous/bin/Debug/net10.0/Asynchronous.deps.json
+/Users/ifanmorgan/Desktop/Asynchronous/bin/Debug/net10.0/Asynchronous.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Asynchronous/bin/Debug/net10.0/Asynchronous.dll
+/Users/ifanmorgan/Desktop/Asynchronous/bin/Debug/net10.0/Asynchronous.pdb
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/Asynchronous.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/Asynchronous.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/Asynchronous.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/Asynchronous.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/Asynchronous.dll
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/refint/Asynchronous.dll
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/Asynchronous.pdb
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/Asynchronous.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Asynchronous/obj/Debug/net10.0/ref/Asynchronous.dll

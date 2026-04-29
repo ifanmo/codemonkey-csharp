@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Arrays/bin/Debug/net10.0/Arrays
+/Users/ifanmorgan/Desktop/Arrays/bin/Debug/net10.0/Arrays.deps.json
+/Users/ifanmorgan/Desktop/Arrays/bin/Debug/net10.0/Arrays.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Arrays/bin/Debug/net10.0/Arrays.dll
+/Users/ifanmorgan/Desktop/Arrays/bin/Debug/net10.0/Arrays.pdb
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/Arrays.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/Arrays.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/Arrays.dll
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/refint/Arrays.dll
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/Arrays.pdb
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/Arrays.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Arrays/obj/Debug/net10.0/ref/Arrays.dll

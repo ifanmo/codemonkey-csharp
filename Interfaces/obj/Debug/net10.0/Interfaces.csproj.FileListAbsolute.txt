@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/Interfaces/bin/Debug/net10.0/Interfaces
+/Users/ifanmorgan/Desktop/Interfaces/bin/Debug/net10.0/Interfaces.deps.json
+/Users/ifanmorgan/Desktop/Interfaces/bin/Debug/net10.0/Interfaces.runtimeconfig.json
+/Users/ifanmorgan/Desktop/Interfaces/bin/Debug/net10.0/Interfaces.dll
+/Users/ifanmorgan/Desktop/Interfaces/bin/Debug/net10.0/Interfaces.pdb
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/Interfaces.dll
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/Interfaces.pdb
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/Interfaces.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll

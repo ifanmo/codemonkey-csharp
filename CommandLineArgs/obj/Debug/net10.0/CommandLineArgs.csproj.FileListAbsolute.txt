@@ -1,0 +1,14 @@
+/Users/ifanmorgan/Desktop/CommandLineArgs/bin/Debug/net10.0/CommandLineArgs
+/Users/ifanmorgan/Desktop/CommandLineArgs/bin/Debug/net10.0/CommandLineArgs.deps.json
+/Users/ifanmorgan/Desktop/CommandLineArgs/bin/Debug/net10.0/CommandLineArgs.runtimeconfig.json
+/Users/ifanmorgan/Desktop/CommandLineArgs/bin/Debug/net10.0/CommandLineArgs.dll
+/Users/ifanmorgan/Desktop/CommandLineArgs/bin/Debug/net10.0/CommandLineArgs.pdb
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/CommandLineArgs.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/CommandLineArgs.AssemblyInfoInputs.cache
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/CommandLineArgs.AssemblyInfo.cs
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/CommandLineArgs.csproj.CoreCompileInputs.cache
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/CommandLineArgs.dll
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/refint/CommandLineArgs.dll
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/CommandLineArgs.pdb
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/CommandLineArgs.genruntimeconfig.cache
+/Users/ifanmorgan/Desktop/CommandLineArgs/obj/Debug/net10.0/ref/CommandLineArgs.dll
